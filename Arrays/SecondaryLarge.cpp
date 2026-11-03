@@ -22,7 +22,8 @@ int main(){
     }
     int Slarge = INT_MIN;
     for(int i = 0 ; i < n ; i++){
-        if(Slarge < arr[i] && arr[i] != large){
+          if(arr[i] == large) continue;
+        if(Slarge < arr[i] ){
             Slarge = arr[i];
         }
 
