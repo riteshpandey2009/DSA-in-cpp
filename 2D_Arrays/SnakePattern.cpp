@@ -1,0 +1,12 @@
+#include <iostream>
+#include<climits>
+using namespace std;
+int main(){
+    int arr[][5]={{6,0,9,2,3},{5,2,6,0,9},{8,4,8,1,7},{4,1,7,3,5}};
+    for(int i = 0 ; i < 4 ; i++){
+        for(int j = 0 ; j < 5 ; j++){
+            if(i%2 == 0) cout<<arr[i][j]<<" ";
+            else cout<<arr[i][4-j]<<" ";
+        }
+    }
+}
